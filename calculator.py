@@ -14,7 +14,7 @@ class RPNCalculator:
 
         tokens = []
         for i, token in enumerate(raw_tokens):
-            if token == "---":
+            if token == "-":
                 if i == 0 or raw_tokens[i - 1] in ("(", "+", "-", "*", "/", "^"):
                     tokens.append("~")
                     continue
